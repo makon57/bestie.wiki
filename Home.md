@@ -7,5 +7,5 @@ Bestie is a web application inspired by SecondHandHounds and the Animal Humane S
 List of features needed for the minimum viable product.
 # [Database Schema](https://github.com/makon57/bestie/wiki/Database-Schema)
 List of Database Schemas
-# [User Stories](https://github.com/makon57/soulshot/wiki/React-Components-List)
+# [User Stories](https://github.com/makon57/bestie/wiki/User-Stories)
 List of React components used.
